@@ -7,15 +7,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Vigneswar | AWS Cloud & DevOps Engineer</title>
+
     <meta name="description" content="Vigneswar's portfolio showcasing AWS cloud architecture, DevOps skills, projects and AWS certification.">
+
+    <!-- Website Tab Icon (Favicon) -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Raleway:wght@700;800;900&display=swap" rel="stylesheet">
-    <a href="https://vigneswar-s.github.io/" target="_blank" class="portfolio-link">
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg">       
+
     <style>
         /* GENERAL STYLING */
 
@@ -81,9 +84,11 @@
             justify-content: center;
             padding: 90px 12%;
             background:
-                radial-gradient(circle at 85% 30%,
-                rgba(37, 99, 235, 0.14),
-                transparent 35%);
+                radial-gradient(
+                    circle at 85% 30%,
+                    rgba(37, 99, 235, 0.14),
+                    transparent 35%
+                );
         }
 
         .hero .welcome {
@@ -117,6 +122,8 @@
             color: #94a3b8;
             font-size: 17px;
         }
+
+        /* BUTTONS */
 
         .btn {
             display: inline-block;
@@ -363,9 +370,9 @@
         </p>
 
         <a href="./Files/Vigneswar-Resume.pdf"
-   class="btn"
-   download="Vigneswar-Resume.pdf">
-    Download My Resume ↓
+           class="btn"
+           download="Vigneswar-Resume.pdf">
+            Download My Resume ↓
         </a>
 
         <a class="btn btn-secondary" href="#projects">
@@ -393,78 +400,71 @@
 
     <!-- SKILLS SECTION -->
 
-    
-<!-- SKILLS SECTION -->
+    <section id="skills">
 
+        <h2>Technical Skills</h2>
 
-<!-- SKILLS SECTION -->
+        <div class="skills">
 
-<section id="skills">
+            <div class="card">
+                <h3>Compute & Containers</h3>
+                <p>
+                    Amazon EC2, AWS Lambda, Amazon ECS,
+                    Amazon EKS, Amazon ECR,
+                    Amazon Machine Images (AMI), Snapshots
+                </p>
+            </div>
 
-    <h2>Technical Skills</h2>
+            <div class="card">
+                <h3>Storage & Databases</h3>
+                <p>
+                    Amazon S3, Amazon EBS, Amazon EFS,
+                    Amazon RDS, Amazon DynamoDB
+                </p>
+            </div>
 
-    <div class="skills">
+            <div class="card">
+                <h3>Infrastructure as Code</h3>
+                <p>
+                    AWS CloudFormation, YAML, AWS CLI
+                </p>
+            </div>
 
-        <div class="card">
-            <h3>Compute & Containers</h3>
-            <p>
-                Amazon EC2, AWS Lambda, Amazon ECS,
-                Amazon EKS, Amazon ECR,
-                Amazon Machine Images (AMI), Snapshots
-            </p>
+            <div class="card">
+                <h3>Networking & Security</h3>
+                <p>
+                    Amazon VPC, Public & Private Subnets,
+                    Application Load Balancer (ALB),
+                    Auto Scaling Groups (ASG),
+                    Amazon Route 53, Amazon CloudFront,
+                    AWS IAM, AWS CloudTrail,
+                    Security Groups, NAT Gateway
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>DevOps & CI/CD</h3>
+                <p>
+                    CI/CD Fundamentals, AWS CodePipeline,
+                    AWS CodeBuild (Fundamentals),
+                    AWS CodeDeploy (Fundamentals),
+                    Jenkins (Fundamentals), Git, GitHub
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Linux Administration</h3>
+                <p>
+                    Red Hat Enterprise Linux (RHEL),
+                    User & Group Management,
+                    File Permissions (chmod, chown),
+                    Storage Management (LVM, fdisk)
+                </p>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>Storage & Databases</h3>
-            <p>
-                Amazon S3, Amazon EBS, Amazon EFS,
-                Amazon RDS, Amazon DynamoDB
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Infrastructure as Code</h3>
-            <p>
-                AWS CloudFormation, YAML, AWS CLI
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Networking & Security</h3>
-            <p>
-                Amazon VPC, Public & Private Subnets,
-                Application Load Balancer (ALB),
-                Auto Scaling Groups (ASG),
-                Amazon Route 53, Amazon CloudFront,
-                AWS IAM, AWS CloudTrail,
-                Security Groups, NAT Gateway
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>DevOps & CI/CD</h3>
-            <p>
-                CI/CD Fundamentals, AWS CodePipeline,
-                AWS CodeBuild (Fundamentals),
-                AWS CodeDeploy (Fundamentals),
-                Jenkins (Fundamentals), Git, GitHub
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Linux Administration</h3>
-            <p>
-                Red Hat Enterprise Linux (RHEL),
-                User & Group Management,
-                File Permissions (chmod, chown),
-                Storage Management (LVM, fdisk)
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
+    </section>
 
     <!-- PROJECTS SECTION -->
 
@@ -479,8 +479,8 @@
                 <h3>AWS Highly Available Web Application</h3>
 
                 <img src="./Images/aws-architecture.png"
-                            alt="AWS Architecture Diagram"
-                             class="project-image">
+                     alt="AWS Architecture Diagram"
+                     class="project-image">
 
                 <p>
                     Built a highly available AWS architecture across
