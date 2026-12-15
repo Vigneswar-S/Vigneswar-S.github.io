@@ -1,0 +1,565 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vigneswar | AWS Cloud & DevOps Engineer</title>
+    <meta name="description" content="Vigneswar's portfolio showcasing AWS cloud architecture, DevOps skills, projects and AWS certification.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Raleway:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* GENERAL STYLING */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: #0b1120;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        a {
+            transition: 0.3s ease;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 9%;
+            background: #111827;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #263449;
+        }
+
+        nav h2 {
+            color: #60a5fa;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 90px 12%;
+            background:
+                radial-gradient(circle at 85% 30%,
+                rgba(37, 99, 235, 0.14),
+                transparent 35%);
+        }
+
+        .hero .welcome {
+            color: #60a5fa;
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 3px;
+        }
+
+        .hero h1 {
+            font-family: 'Raleway', sans-serif;
+            font-size: clamp(52px, 7vw, 82px);
+            font-weight: 900;
+            letter-spacing: -2px;
+            line-height: 1.2;
+            background: linear-gradient(90deg, #60a5fa, #c084fc);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero h2 {
+            color: #e2e8f0;
+            font-size: 27px;
+            font-weight: 500;
+        }
+
+        .hero .intro {
+            max-width: 650px;
+            margin: 22px 0;
+            color: #94a3b8;
+            font-size: 17px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 13px 27px;
+            border-radius: 7px;
+            text-decoration: none;
+            margin-top: 15px;
+            width: fit-content;
+            font-weight: 600;
+        }
+
+        .btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 1px solid #60a5fa;
+            color: #60a5fa;
+        }
+
+        .btn-secondary:hover {
+            background: #172033;
+        }
+
+        /* COMMON SECTION STYLING */
+
+        section {
+            padding: 75px 12%;
+            scroll-margin-top: 85px;
+        }
+
+        section h2 {
+            font-size: 34px;
+            color: #60a5fa;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+        section > p {
+            color: #cbd5e1;
+            max-width: 850px;
+        }
+
+        /* SKILLS AND PROJECTS */
+
+        .skills,
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: #172033;
+            padding: 26px;
+            border-radius: 12px;
+            border: 1px solid #263449;
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #60a5fa;
+        }
+
+        .card h3 {
+            color: #93c5fd;
+            margin-bottom: 12px;
+            font-size: 19px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            font-size: 15px;
+        }
+
+        .card a {
+            color: #60a5fa;
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .card a:hover {
+            color: #a78bfa;
+        }
+
+        .project-image {
+            width: 100%;
+            max-height: 350px;
+            object-fit: contain;
+            display: block;
+            border-radius: 8px;
+            margin: 15px auto;
+            border: 1px solid #334155;
+        }
+
+        /* CERTIFICATION */
+
+        .certification-card {
+            max-width: 650px;
+            border-left: 4px solid #60a5fa;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact-intro {
+            color: #94a3b8;
+            margin-bottom: 30px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .contact-card {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 23px;
+            background: #172033;
+            border: 1px solid #263449;
+            border-radius: 12px;
+            text-decoration: none;
+            min-width: 0;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            border-color: #60a5fa;
+            background: #1e293b;
+        }
+
+        .contact-icon {
+            font-size: 28px;
+        }
+
+        .contact-card h3 {
+            color: #93c5fd;
+            font-size: 17px;
+        }
+
+        .contact-card p {
+            color: #cbd5e1;
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: #94a3b8;
+            border-top: 1px solid #263449;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 700px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+                padding: 18px 5%;
+            }
+
+            nav div {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+                font-size: 13px;
+            }
+
+            .hero {
+                min-height: 75vh;
+                padding: 65px 7%;
+            }
+
+            .hero h1 {
+                letter-spacing: -2px;
+            }
+
+            .hero h2 {
+                font-size: 22px;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+
+            section h2 {
+                font-size: 29px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <h2>VIGNESWAR</h2>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certification">Certification</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <div class="hero">
+
+        <p class="welcome">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm Vigneswar</h1>
+
+        <h2>AWS Cloud & DevOps Engineer</h2>
+
+        <p class="intro">
+            AWS Certified Solutions Architect – Associate.
+            Passionate about cloud computing, infrastructure,
+            automation and building highly available applications.
+        </p>
+
+        <a href="./files/Vigneswar-Resume.pdf"
+           class="btn"
+           download="Vigneswar-Resume.pdf">
+            Download My Resume ↓
+        </a>
+
+        <a class="btn btn-secondary" href="#projects">
+            Explore My Projects →
+        </a>
+
+    </div>
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am an AWS Certified Solutions Architect – Associate
+            with hands-on experience building cloud infrastructure
+            using AWS services. I am continuously developing my
+            skills in Linux, networking, Git, Docker and DevOps
+            practices. My goal is to build secure, scalable and
+            highly available cloud solutions.
+        </p>
+
+    </section>
+
+    <!-- SKILLS SECTION -->
+
+    <section id="skills">
+
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+
+            <div class="card">
+                <h3>AWS Cloud</h3>
+                <p>
+                    EC2, VPC, ALB, Auto Scaling, IAM,
+                    S3, NAT Gateway
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>DevOps</h3>
+                <p>
+                    Git, GitHub, CI/CD Fundamentals,
+                    Jenkins Fundamentals
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Linux</h3>
+                <p>
+                    RHEL, Shell Scripting, User Management,
+                    File Permissions
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Infrastructure as Code</h3>
+                <p>
+                    CloudFormation, YAML, AWS CLI
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="projects">
+
+            <div class="card">
+
+                <h3>AWS Highly Available Web Application</h3>
+
+                <img src="images/aws-architecture.png"
+                     alt="AWS Highly Available Web Application Architecture"
+                     class="project-image">
+
+                <p>
+                    Built a highly available AWS architecture across
+                    two Availability Zones using VPC, public and private
+                    subnets, EC2, Auto Scaling, Bastion Host and
+                    Application Load Balancer.
+                </p>
+
+                <a href="https://github.com/Vigneswar-S/AWS-Two-Tier-Project"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project on GitHub →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CERTIFICATION SECTION -->
+
+    <section id="certification">
+
+        <h2>Certification</h2>
+
+        <div class="card certification-card">
+
+            <h3>AWS Certified Solutions Architect – Associate</h3>
+
+            <p>
+                Certification: SAA-C03
+                <br>
+                Achieved: October 2026
+            </p>
+
+            <a href="https://cp.certmetrics.com/amazon/en/credentials/status/4282222"
+               target="_blank"
+               rel="noopener noreferrer">
+                Verify My Certification →
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact">
+
+        <h2>Let's Connect</h2>
+
+        <p class="contact-intro">
+            Interested in working together or discussing
+            cloud and DevOps? Feel free to reach out!
+        </p>
+
+        <div class="contact-grid">
+
+            <a class="contact-card"
+               href="mailto:vigneswar21h117@gmail.com">
+
+                <span class="contact-icon">✉️</span>
+
+                <div>
+                    <h3>Email</h3>
+                    <p>vigneswar21h117@gmail.com</p>
+                </div>
+
+            </a>
+
+            <a class="contact-card"
+               href="https://github.com/Vigneswar-S"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <span class="contact-icon">💻</span>
+
+                <div>
+                    <h3>GitHub</h3>
+                    <p>View my repositories</p>
+                </div>
+
+            </a>
+
+            <a class="contact-card"
+               href="https://www.linkedin.com/in/vigneswar5"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <span class="contact-icon">🔗</span>
+
+                <div>
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me</p>
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Vigneswar | AWS Cloud & DevOps Portfolio
+        </p>
+
+    </footer>
+
+</body>
+</html>
